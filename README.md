@@ -6,6 +6,10 @@
 
 ## Preview
 
+## 🎥 Demo
+
+![DesktopAltTab Demo](media/DesktopAltTab.gif)
+
 ### Alt+Tab switcher
 
 ![DesktopAltTab Alt+Tab switcher](screenshots/alt-tab.jpg)
