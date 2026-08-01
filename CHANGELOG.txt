@@ -1,0 +1,16 @@
+DesktopAltTab changelog
+
+2.1.0 — First public stable release
+- Added polished English and Ukrainian documentation.
+- Added final Alt+Tab, settings and advanced-settings screenshots.
+- Consolidated the project into one universal package for GitHub, Reddit and friends.
+- Preserved the stable adaptive layout, transparent background and live DWM previews.
+- Print Screen captures the monitor containing DesktopAltTab.
+- Removed the abandoned hidden tray screenshot experiment.
+- Updated application and release metadata to 2.1.0.
+
+2.0.18
+- Added one-monitor Print Screen clipboard cropping while DesktopAltTab is visible.
+
+2.0.15
+- Stable customizable switcher baseline.

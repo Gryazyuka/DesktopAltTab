@@ -1,0 +1,21 @@
+DesktopAltTab 2.1.0 Final — швидкий старт
+
+ДЛЯ ЗВИЧАЙНОГО КОРИСТУВАЧА
+1. Розпакуйте DesktopAltTab_2.1.0_Windows_x64.zip.
+2. Перемістіть папку в %LocalAppData%\Programs\DesktopAltTab.
+3. Запустіть DesktopAltTab.exe.
+4. За потреби увімкніть автозапуск у меню трея.
+
+ЗНІМОК ALT+TAB
+1. Відкрийте DesktopAltTab через Alt+Tab.
+2. Відпустіть Tab, продовжуючи тримати Alt.
+3. Натисніть Print Screen.
+4. Відкрийте Paint та натисніть Ctrl+V.
+5. Вставиться монітор, на якому був відкритий DesktopAltTab.
+
+ДЛЯ ЗБІРКИ ВИХІДНОГО КОДУ
+1. Встановіть .NET 8 SDK.
+2. Запустіть build.bat.
+3. Готовий EXE буде в bin\Release\net8.0-windows\win-x64\publish.
+
+Користувачам готового релізу .NET встановлювати не потрібно.

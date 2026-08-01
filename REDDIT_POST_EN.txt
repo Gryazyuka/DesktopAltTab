@@ -1,0 +1,22 @@
+Title: I built a modern customizable Alt+Tab replacement for Windows — DesktopAltTab 2.1.0
+
+I spent the last few days building DesktopAltTab because I wanted a cleaner, larger and much more customizable alternative to the default Windows Alt+Tab interface.
+
+Main features:
+- live DWM previews
+- adaptive cards based on real window proportions
+- a dedicated Desktop card
+- mouse and keyboard navigation
+- close buttons directly inside Alt+Tab
+- adjustable scale, spacing, rounding, highlight color, borders and glow
+- multiple animation styles and FPS limits
+- Ukrainian and English interface
+- dark/light settings and tray menu
+- multi-monitor support
+- Print Screen captures only the monitor containing the switcher
+- portable self-contained x64 build (no .NET installation required)
+
+This is the first polished public stable release. Feedback, bug reports and suggestions are welcome.
+
+GitHub: https://github.com/Gryazyuka/DesktopAltTab
+Download: open the Releases section and get DesktopAltTab_2.1.0_Windows_x64.zip

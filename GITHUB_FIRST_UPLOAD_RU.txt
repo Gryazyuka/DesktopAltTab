@@ -1,0 +1,34 @@
+DESKTOPALTTAB 2.1.0 — ПЕРВАЯ ЧИСТАЯ ПУБЛИКАЦИЯ НА GITHUB
+
+1. Создай новый публичный репозиторий:
+   Repository name: DesktopAltTab
+   Description: A modern and customizable Alt+Tab replacement for Windows 10 and Windows 11.
+   Не добавляй README, .gitignore или лицензию при создании.
+
+2. Распакуй этот архив.
+
+3. На странице пустого репозитория нажми “uploading an existing file”.
+
+4. Перетащи ВСЁ содержимое папки DesktopAltTab_2.1.0_Final_Universal_Source.
+   Не загружай bin, obj и release_output, если они появились после сборки.
+
+5. Commit message:
+   Initial DesktopAltTab 2.1.0 public release
+
+6. Открой Settings/шестерёнку блока About и добавь Topics:
+   windows, windows-11, windows-10, alt-tab, window-switcher,
+   desktop-app, csharp, dotnet, winforms, productivity, customization
+
+7. Перед созданием Release запусти make_release.bat.
+   Он создаст папку release_output с файлами:
+   DesktopAltTab_2.1.0_Windows_x64.zip
+   DesktopAltTab_2.1.0_SHA256.txt
+
+8. На GitHub открой Releases → Draft a new release.
+   Tag: v2.1.0
+   Title: DesktopAltTab 2.1.0 — First Public Stable Release
+   Описание возьми из RELEASE_NOTES_EN.md.
+   Прикрепи оба файла из release_output.
+   Не ставь галочку Pre-release.
+
+9. После публикации открой репозиторий в режиме инкогнито и проверь README, картинки и загрузку ZIP.

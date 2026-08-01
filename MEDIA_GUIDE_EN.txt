@@ -1,0 +1,10 @@
+Recommended Reddit media
+
+1. One clean screenshot with 7–12 mixed windows.
+2. One comparison image: standard Windows Alt+Tab vs DesktopAltTab.
+3. A short 10–20 second video showing:
+   - keyboard switching
+   - mouse selection
+   - closing a window
+   - opening Settings and changing one highlight color
+4. Hide private names, chats, paths and notifications before recording.
